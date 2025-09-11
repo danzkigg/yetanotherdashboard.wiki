@@ -1,7 +1,7 @@
 The Rancher widget displays real-time information from your Rancher cluster management platform, including cluster health, node status, and running workloads.
 
 <div align="center">
-<img width="500" height="300" alt="rancher" src="https://github.com/user-attachments/assets/26979c95-a1a1-40dc-b3d1-3bfd246d81ef" />
+<img width="529" height="290" alt="rancher" src="https://github.com/user-attachments/assets/26979c95-a1a1-40dc-b3d1-3bfd246d81ef" />
 </div>
 
 ## What it Shows
