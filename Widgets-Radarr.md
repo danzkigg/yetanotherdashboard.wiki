@@ -1,7 +1,7 @@
 The Radarr widget displays real-time information from your Radarr, including movie count, wanted movies, and download queue status.
 
 <div align="center">
-<img width="500" height="300" alt="radarr" src="https://github.com/user-attachments/assets/00e39c21-2f5d-442f-87d7-24170e14779a" />
+<img width="539" height="288" alt="radarr" src="https://github.com/user-attachments/assets/00e39c21-2f5d-442f-87d7-24170e14779a" />
 </div>
 
 ## What it Shows
