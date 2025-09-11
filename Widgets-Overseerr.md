@@ -1,7 +1,7 @@
 The Overseerr widget displays real-time information from your Overseerr, showing request counts and status for your Plex media server.
 
 <div align="center">
-<img width="500" height="300" alt="overseerr" src="https://github.com/user-attachments/assets/755063ac-d98f-449c-aaf3-1acafb647afe" />
+<img width="538" height="286" alt="overseerr" src="https://github.com/user-attachments/assets/755063ac-d98f-449c-aaf3-1acafb647afe" />
 </div>
 
 ## What it Shows
