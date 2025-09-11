@@ -15,12 +15,12 @@ Widgets appear below the service name and description on your dashboard cards. T
 
 YAD currently supports widgets for popular self-hosted applications:
 
-- **[Sonarr]()** 
-- **[Radarr]()**
-- **[Tautulli]()**
-- **[qBittorrent]()**
-- **[Rancher]()**
-- **[Overseerr]()**
+- **[Sonarr](https://github.com/danzkigg/yetanotherdashboard/wiki/Widgets-Sonarr)** 
+- **[Radarr](https://github.com/danzkigg/yetanotherdashboard/wiki/Widgets-Radarr)**
+- **[Tautulli](https://github.com/danzkigg/yetanotherdashboard/wiki/Widgets-Tautulli)**
+- **[qBittorrent](https://github.com/danzkigg/yetanotherdashboard/wiki/Widgets-qBittorrent)**
+- **[Rancher](https://github.com/danzkigg/yetanotherdashboard/wiki/Widgets-Rancher)**
+- **[Overseerr](https://github.com/danzkigg/yetanotherdashboard/wiki/Widgets-Overseerr)**
 
 ## Getting Started
 
