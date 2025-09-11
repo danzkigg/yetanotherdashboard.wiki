@@ -20,6 +20,7 @@ YAD currently supports widgets for popular self-hosted applications:
 - **[Tautulli]()**
 - **[qBittorrent]()**
 - **[Rancher]()**
+- **[Overseerr]()**
 
 ## Getting Started
 
