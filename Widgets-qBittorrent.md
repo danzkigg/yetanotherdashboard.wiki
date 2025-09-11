@@ -1,7 +1,7 @@
 The qBittorrent widget displays real-time information from your qBittorrent torrent client, showing download/upload speeds and torrent counts.
 
 <div align="center">
-<img width="500" height="300" alt="qbittorrent" src="https://github.com/user-attachments/assets/ad8e90e5-a512-412c-841a-51d5a4dc533a" />
+<img width="526" height="284" alt="qbittorrent" src="https://github.com/user-attachments/assets/ad8e90e5-a512-412c-841a-51d5a4dc533a" />
 </div>
 
 ## What it Shows
