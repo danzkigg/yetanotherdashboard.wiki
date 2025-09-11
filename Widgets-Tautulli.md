@@ -1,7 +1,7 @@
 The Tautulli widget displays real-time information from your Plex server, showing currently active streaming sessions with detailed playback information.
 
 <div align="center">
-<img width="500" height="700" alt="plex" src="https://github.com/user-attachments/assets/a6772fae-f0c5-4c3a-9e6d-55502c3dee9e" />
+<img width="543" height="745" alt="plex" src="https://github.com/user-attachments/assets/a6772fae-f0c5-4c3a-9e6d-55502c3dee9e" />
 </div>
 
 ## What it Shows
