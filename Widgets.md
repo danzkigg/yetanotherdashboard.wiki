@@ -15,12 +15,22 @@ Widgets appear below the service name and description on your dashboard cards. T
 
 YAD currently supports widgets for popular self-hosted applications:
 
-- **[Sonarr](https://github.com/danzkigg/yetanotherdashboard/wiki/Widgets-Sonarr)** 
-- **[Radarr](https://github.com/danzkigg/yetanotherdashboard/wiki/Widgets-Radarr)**
-- **[Tautulli](https://github.com/danzkigg/yetanotherdashboard/wiki/Widgets-Tautulli)**
-- **[qBittorrent](https://github.com/danzkigg/yetanotherdashboard/wiki/Widgets-qBittorrent)**
-- **[Rancher](https://github.com/danzkigg/yetanotherdashboard/wiki/Widgets-Rancher)**
 - **[Overseerr](https://github.com/danzkigg/yetanotherdashboard/wiki/Widgets-Overseerr)**
+- **[Portainer](https://github.com/danzkigg/yetanotherdashboard/wiki/Widgets-Portainer)**
+- **[qBittorrent](https://github.com/danzkigg/yetanotherdashboard/wiki/Widgets-qBittorrent)**
+- **[Radarr](https://github.com/danzkigg/yetanotherdashboard/wiki/Widgets-Radarr)**
+- **[Rancher](https://github.com/danzkigg/yetanotherdashboard/wiki/Widgets-Rancher)**
+- **[Sonarr](https://github.com/danzkigg/yetanotherdashboard/wiki/Widgets-Sonarr)** 
+- **[Tautulli](https://github.com/danzkigg/yetanotherdashboard/wiki/Widgets-Tautulli)**
+
+## Requesting New Integrations
+
+Don't see your favorite service? You can request new integrations:
+
+1. **Submit a request** - [Create an integration request issue](https://github.com/danzkigg/yetanotherdashboard/issues/new?assignees=&labels=enhancement%2Cintegration&template=integration_request.md&title=%5BINTEGRATION%5D+Service+Name)
+2. **Provide details** - Include API documentation, use cases, and desired data points
+
+Popular requests with good API documentation are prioritized for development.
 
 ## Getting Started
 
