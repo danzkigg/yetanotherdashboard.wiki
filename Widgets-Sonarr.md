@@ -1,6 +1,8 @@
-# Sonarr Widget
-
 The Sonarr widget displays real-time information from your Sonarr, including series count, wanted episodes, and download queue status.
+
+<div align="center">
+<img width="500" height="300" alt="sonarr" src="https://github.com/user-attachments/assets/b00fbe96-ff37-4a4a-8c95-3151b0a093bb" />
+</div>
 
 ## What it Shows
 
