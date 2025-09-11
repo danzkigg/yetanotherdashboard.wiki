@@ -1,5 +1,3 @@
-# Dashboard Layout Configuration
-
 This explains all available layout configuration options for YAD.
 
 ## Configuration Structure
