@@ -17,6 +17,7 @@ YAD currently supports widgets for popular self-hosted applications:
 
 - **[Overseerr](https://github.com/danzkigg/yetanotherdashboard/wiki/Widgets-Overseerr)**
 - **[Portainer](https://github.com/danzkigg/yetanotherdashboard/wiki/Widgets-Portainer)**
+- **[Proxmox](https://github.com/danzkigg/yetanotherdashboard/wiki/Widgets-Proxmox)**
 - **[qBittorrent](https://github.com/danzkigg/yetanotherdashboard/wiki/Widgets-qBittorrent)**
 - **[Radarr](https://github.com/danzkigg/yetanotherdashboard/wiki/Widgets-Radarr)**
 - **[Rancher](https://github.com/danzkigg/yetanotherdashboard/wiki/Widgets-Rancher)**
