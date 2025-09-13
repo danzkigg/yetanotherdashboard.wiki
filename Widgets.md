@@ -22,6 +22,7 @@ YAD currently supports widgets for popular self-hosted applications:
 - **[Radarr](https://github.com/danzkigg/yetanotherdashboard/wiki/Widgets-Radarr)**
 - **[Rancher](https://github.com/danzkigg/yetanotherdashboard/wiki/Widgets-Rancher)**
 - **[Sonarr](https://github.com/danzkigg/yetanotherdashboard/wiki/Widgets-Sonarr)** 
+- **[Tailscale](https://github.com/danzkigg/yetanotherdashboard/wiki/Widgets-Tailscale)**
 - **[Tautulli](https://github.com/danzkigg/yetanotherdashboard/wiki/Widgets-Tautulli)**
 
 ## Requesting New Integrations
