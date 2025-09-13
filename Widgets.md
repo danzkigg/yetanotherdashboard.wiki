@@ -15,15 +15,15 @@ Widgets appear below the service name and description on your dashboard cards. T
 
 YAD currently supports widgets for popular self-hosted applications:
 
-- **[Overseerr](https://github.com/danzkigg/yetanotherdashboard/wiki/Widgets-Overseerr)**
-- **[Portainer](https://github.com/danzkigg/yetanotherdashboard/wiki/Widgets-Portainer)**
-- **[Proxmox](https://github.com/danzkigg/yetanotherdashboard/wiki/Widgets-Proxmox)**
-- **[qBittorrent](https://github.com/danzkigg/yetanotherdashboard/wiki/Widgets-qBittorrent)**
-- **[Radarr](https://github.com/danzkigg/yetanotherdashboard/wiki/Widgets-Radarr)**
-- **[Rancher](https://github.com/danzkigg/yetanotherdashboard/wiki/Widgets-Rancher)**
-- **[Sonarr](https://github.com/danzkigg/yetanotherdashboard/wiki/Widgets-Sonarr)** 
-- **[Tailscale](https://github.com/danzkigg/yetanotherdashboard/wiki/Widgets-Tailscale)**
-- **[Tautulli](https://github.com/danzkigg/yetanotherdashboard/wiki/Widgets-Tautulli)**
+- **[Overseerr](https://github.com/danzkigg/yetanotherdashboard/wiki/Widgets:-Overseerr)**
+- **[Portainer](https://github.com/danzkigg/yetanotherdashboard/wiki/Widgets:-Portainer)**
+- **[Proxmox](https://github.com/danzkigg/yetanotherdashboard/wiki/Widgets:-Proxmox)**
+- **[qBittorrent](https://github.com/danzkigg/yetanotherdashboard/wiki/Widgets:-qBittorrent)**
+- **[Radarr](https://github.com/danzkigg/yetanotherdashboard/wiki/Widgets:-Radarr)**
+- **[Rancher](https://github.com/danzkigg/yetanotherdashboard/wiki/Widgets:-Rancher)**
+- **[Sonarr](https://github.com/danzkigg/yetanotherdashboard/wiki/Widgets:-Sonarr)** 
+- **[Tailscale](https://github.com/danzkigg/yetanotherdashboard/wiki/Widgets:-Tailscale)**
+- **[Tautulli](https://github.com/danzkigg/yetanotherdashboard/wiki/Widgets:-Tautulli)**
 
 ## Requesting New Integrations
 
